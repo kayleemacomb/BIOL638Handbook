@@ -397,6 +397,23 @@ write.csv(all_genes, "DGE_results.csv")
 
 The write.csv function saves our results so we can open them in Excel or another program.
 
+### Saving Plots with Code
+
+```r
+p <- ggplot(mds_dataframe, aes(x=pc1, y=pc2, color=poptemp)) +
+  geom_point(size=3)
+
+ggsave("mds_plot.png", p, width=6, height=5)
+```
+
+For base R plots like volcanoplot:
+
+```r
+png("volcano_plot.png")
+volcanoplot(fit, coef=2)
+dev.off()
+```
+
 ### Helpful Tips
 
 - Check which coefficient you are plotting.
