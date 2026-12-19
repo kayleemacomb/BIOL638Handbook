@@ -530,3 +530,15 @@ If the console shows a + instead of a >, R is waiting for you to finish your com
 Zhao et al. (2015). Parallel Gene Expression Differences between Low and High Latitude Populations of Drosophila melanogaster and D. simulans.
 
 https://doi.org/10.1371/journal.pgen.1005184
+
+
+## Checking Normalization Factors
+
+After normalization, use the following command to check library sizes and normalization factors.
+
+```r
+DGE$samples
+```
+
+This helps us check our samples before continuing with differential gene expression analysis.
+
