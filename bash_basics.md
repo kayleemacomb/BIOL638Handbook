@@ -92,6 +92,19 @@ Start every bash script with the shebang:
 
 
 
+## Sorting and Counting Data
+
+- `sort -n` sorts numbers from smallest to largest.
+- `wc -l` counts the number of lines in a file.
+- `uniq` removes consecutive duplicate lines.
+
+The pipe symbol passes the output of one command into another command.
+
+```bash
+sort -n lengths.txt | head
+```
+
+This displays the 10 smallest values in the file. This is useful when working with exon lengths, like we did in Mini Project 1.
 
 
 
