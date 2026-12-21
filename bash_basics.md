@@ -109,3 +109,17 @@ This displays the 10 smallest values in the file. This is useful when working wi
 
 
 
+## Saving Output to a File
+
+Instead of displaying the results in the terminal, we can save them to a file using redirection.
+
+- `>` saves the output to a file and overwrites existing content.
+- `>>` adds the output to the end of an existing file.
+
+```bash
+sort -n lengths.txt > sorted_lengths.txt
+```
+
+This saves the sorted exon lengths into a new file.
+
+Be careful when using '>' because it can overwrite previous results.
