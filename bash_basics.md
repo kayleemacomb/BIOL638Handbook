@@ -109,3 +109,20 @@ This displays the 10 smallest values in the file. This is useful when working wi
 
 
 
+## Extracting Columns with awk
+
+The awk command is useful for extracting specific columns from a file.
+
+```bash
+awk -F '\t' '{print $3}' samples.gff
+```
+
+This displays the third column of a GFF file, which contains the feature type.
+
+```bash
+awk -F '\t' '$3 == "exon" {print $4, $5}' samples.gff
+```
+
+This extracts the start and end positions of exons. This is useful when calculating exon lengths for Mini Project 1.
+
+Remember that column numbers in awk start at 1.
