@@ -109,3 +109,20 @@ This displays the 10 smallest values in the file. This is useful when working wi
 
 
 
+## Using For Loops
+
+For loops allow us to run the same command on multiple files instead of doing each file individually.
+
+```bash
+for file in *.gff
+do
+    echo "$file"
+    awk -F '\t' '$3 == "exon" {print $5-$4+1}' "$file"
+done
+```
+
+This loop goes through each GFF file and calculates the length of each exon. Adding 1 accounts for both the start and end positions.
+
+This is useful when comparing exon lengths across multiple organisms for Mini Project 1.
+
+Remember to end every for loop with `done`.
